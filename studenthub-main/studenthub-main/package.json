@@ -1,0 +1,13 @@
+{
+  "name": "studenthub",
+  "version": "1.0.0",
+  "description": "StudentHub Full Stack Academic Platform",
+  "scripts": {
+    "install-all": "npm install && npm install --prefix backend && npm install --prefix frontend",
+    "dev": "concurrently \"npm run dev --prefix frontend\" \"npm start --prefix backend\""
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
